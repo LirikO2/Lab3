@@ -1,0 +1,12 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindDependencyMacro.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindGTest.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/GoogleTest.cmake
+C:/dev/lab3/tests/CMakeLists.txt
+C:/dev/vcpkg/installed/x64-windows/share/gtest/GTestConfig.cmake
+C:/dev/vcpkg/installed/x64-windows/share/gtest/GTestConfigVersion.cmake
+C:/dev/vcpkg/installed/x64-windows/share/gtest/GTestTargets-debug.cmake
+C:/dev/vcpkg/installed/x64-windows/share/gtest/GTestTargets-release.cmake
+C:/dev/vcpkg/installed/x64-windows/share/gtest/GTestTargets.cmake

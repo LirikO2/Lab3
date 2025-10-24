@@ -1,0 +1,5 @@
+if(EXISTS "C:/dev/lab3/build/tests/figures_tests[1]_tests.cmake")
+  include("C:/dev/lab3/build/tests/figures_tests[1]_tests.cmake")
+else()
+  add_test(figures_tests_NOT_BUILT figures_tests_NOT_BUILT)
+endif()

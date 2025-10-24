@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/lab3/build/cmake_install.cmake",
+		"C:/dev/lab3/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

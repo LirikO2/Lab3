@@ -1,0 +1,4 @@
+C:/dev/lab3/build/CMakeFiles/figures_main.dir
+C:/dev/lab3/build/CMakeFiles/ALL_BUILD.dir
+C:/dev/lab3/build/CMakeFiles/ZERO_CHECK.dir
+C:/dev/lab3/build/tests/CMakeFiles/figures_tests.dir
